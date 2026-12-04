@@ -11,7 +11,9 @@ Jeg ser etter deltidsjobb innen IT-støtte, en junior sikkerhetsstilling eller i
 <a href="https://www.credly.com/badges/04571a21-8d8a-49f4-8a3d-3cd8bca8d3a1/public_url">
   <img src="ethical-hacker.png" width="120" alt="Cisco Ethical Hacker">
 </a>
-<img src="networking-basics.png" width="120" alt="Cisco Networking Basics">
+<a href="https://www.credly.com/badges/a9f50327-dc80-4c5c-8f0f-90f9d57c5ad1/public_url">
+  <img src="networking-basics.png" width="120" alt="Cisco Networking Basics">
+</a>
 
 Cisco Ethical Hacker og Cisco Networking Basics, 2026.
 
